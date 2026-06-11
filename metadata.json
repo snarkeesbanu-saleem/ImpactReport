@@ -1,0 +1,6 @@
+{
+  "name": "AI Social Impact Report Generator",
+  "description": "An executive tool to research, structure, and synthesize professional data analysis reports on NGOs, volunteering, fundraising, and education using AI models, featuring data charts, Word/PDF exporting, and sharing tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
