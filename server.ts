@@ -216,6 +216,11 @@ const startServer = async () => {
   });
 };
 
-startServer().catch((err) => {
-  console.error("Critical server failure:", err);
-});
+// Only start the listener if not running in a serverless environment (like Vercel)
+if (!process.env.VERCEL) {
+  startServer().catch((err) => {
+    console.error("Critical server failure:", err);
+  });
+}
+
+export default app;
